@@ -14,3 +14,4 @@ source ./install-terraform.sh
 source ./install-timer.sh
 source ./install-tmux.sh
 source ./install-uv.sh
+source ./install-firefox.sh
