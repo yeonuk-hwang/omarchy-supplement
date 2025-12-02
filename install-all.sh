@@ -2,7 +2,6 @@
 
 sudo yay -Sy
 
-source ./install-alman.sh
 source ./install-aws.sh
 source ./install-bluez-utils.sh
 source ./install-expac.sh
