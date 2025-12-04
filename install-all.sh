@@ -7,6 +7,7 @@ source ./install-bluez-utils.sh
 source ./install-elephant-1password.sh
 source ./install-expac.sh
 source ./install-firefox.sh
+source ./install-hyprmon.sh
 source ./install-keyd.sh
 source ./install-korean-keyboard.sh
 source ./install-lolcat.sh
